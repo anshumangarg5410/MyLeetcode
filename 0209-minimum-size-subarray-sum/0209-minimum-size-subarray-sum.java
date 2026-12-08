@@ -6,11 +6,11 @@ class Solution {
         int n = nums.length;
 
         for(; right < n; right++) {
-            System.out.println(sum);
+            // System.out.println(sum);
             sum += nums[right];
 
             while (sum >= target && left < n) {
-                System.out.println(sum);
+                // System.out.println(sum);
                 ans = Math.min(right - left + 1, ans);
                 sum -= nums[left++];
             }
